@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jon Dawson - Product Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <!-- Progress Bar -->
+        <div class="progress-bar" id="progressBar"></div>
+        
+        <nav class="nav">
+            <div class="nav-left">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#service" class="nav-link">Service</a>
+            </div>
+            <div class="nav-center">
+                <a href="#home" class="logo">JD</a>
+            </div>
+            <div class="nav-right">
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">I'm Jon Dawson, Product Designer</h1>
+                <p class="hero-description">
+                    Passionate about creating innovative digital experiences that connect users with meaningful solutions. 
+                    Specializing in user-centered design and cutting-edge technology.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">About</button>
+                    <button class="btn btn-secondary">Download CV</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="Jon Dawson" class="profile-image">
+                    <div class="purple-bg"></div>
+                    <div class="arrow-right">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="vertical-text">Product Designer</div>
+                <div class="social-icons">
+                    <div class="social-icon"><i class="fab fa-linkedin"></i></div>
+                    <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                    <div class="social-icon"><i class="fab fa-dribbble"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Expertise Section -->
+    <section id="service" class="expertise">
+        <div class="section-header">
+            <h3 class="section-subtitle">MY EXPERTISE</h3>
+            <h2 class="section-title">Innovative Solutions</h2>
+            <p class="section-description">
+                Delivering cutting-edge design solutions that transform businesses and enhance user experiences.
+            </p>
+        </div>
+        <div class="expertise-grid">
+            <div class="expertise-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=200&fit=crop" alt="Mobile App Design">
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="expertise-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=200&fit=crop" alt="Brand Design">
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="expertise-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=300&h=200&fit=crop" alt="Web Development">
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section class="skills">
+        <div class="section-header">
+            <h3 class="section-subtitle">MY SKILLS</h3>
+            <h2 class="section-title">Technical Expertise</h2>
+            <p class="section-description">
+                Mastering the tools and technologies that bring creative visions to life.
+            </p>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skills-category">
+                <h3 class="category-title">Design Tools</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">Figma</div>
+                            <div class="skill-percentage">95%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                        <div class="skill-description">UI/UX Design, Prototyping, Design Systems</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">Photoshop</div>
+                            <div class="skill-percentage">90%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                        <div class="skill-description">Photo Editing, Digital Art, Mockups</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">Illustrator</div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                        <div class="skill-description">Vector Graphics, Logo Design, Icons</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">Sketch</div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                        <div class="skill-description">Mac Design, Prototyping, Collaboration</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-category">
+                <h3 class="category-title">Development</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">HTML/CSS</div>
+                            <div class="skill-percentage">88%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                        <div class="skill-description">Responsive Design, CSS Grid, Flexbox</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">JavaScript</div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                        <div class="skill-description">ES6+, DOM Manipulation, APIs</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">React</div>
+                            <div class="skill-percentage">70%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                        <div class="skill-description">Component Design, Hooks, State Management</div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-logo">Node.js</div>
+                            <div class="skill-percentage">65%</div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 65%"></div>
+                        </div>
+                        <div class="skill-description">Backend Development, APIs, Express</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Works Section -->
+    <section id="portfolio" class="featured-works">
+        <div class="section-header">
+            <h2 class="section-title">Featured Works</h2>
+        </div>
+        
+        <!-- Portfolio Filters -->
+        <div class="portfolio-filters">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="portfolioSearch" placeholder="Search projects..." class="search-input">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+        </div>
+        
+        <div class="works-grid" id="worksGrid">
+            <div class="work-item large" data-category="web" data-tags="react,design,responsive">
+                <div class="work-title">E-Commerce Platform</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Modern React application with advanced features</p>
+                        <div class="work-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project1">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="E-Commerce Platform">
+            </div>
+            <div class="work-item" data-category="mobile" data-tags="ios,swift,design">
+                <div class="work-title">Fitness Tracker App</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>Fitness Tracker App</h3>
+                        <p>iOS app for tracking workouts and health metrics</p>
+                        <div class="work-tags">
+                            <span class="tag">Swift</span>
+                            <span class="tag">iOS</span>
+                            <span class="tag">HealthKit</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project2">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=200&h=200&fit=crop" alt="Fitness Tracker App">
+            </div>
+            <div class="work-item" data-category="branding" data-tags="logo,brand,identity">
+                <div class="work-title">Tech Startup Brand</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>Tech Startup Brand</h3>
+                        <p>Complete brand identity and visual design</p>
+                        <div class="work-tags">
+                            <span class="tag">Branding</span>
+                            <span class="tag">Logo Design</span>
+                            <span class="tag">Identity</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project3">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=200&h=200&fit=crop" alt="Tech Startup Brand">
+            </div>
+            <div class="work-item" data-category="ui" data-tags="ui,ux,prototype">
+                <div class="work-title">Dashboard Design</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>Dashboard Design</h3>
+                        <p>Modern admin dashboard with intuitive UX</p>
+                        <div class="work-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">Prototype</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project4">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=200&h=200&fit=crop" alt="Dashboard Design">
+            </div>
+            <div class="work-item" data-category="web" data-tags="vue,api,modern">
+                <div class="work-title">API Dashboard</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>API Dashboard</h3>
+                        <p>Vue.js application for API management</p>
+                        <div class="work-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Modern</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project5">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=200&h=200&fit=crop" alt="API Dashboard">
+            </div>
+            <div class="work-item" data-category="mobile" data-tags="android,kotlin,ui">
+                <div class="work-title">Social Media App</div>
+                <div class="work-overlay">
+                    <div class="work-info">
+                        <h3>Social Media App</h3>
+                        <p>Android app with modern Material Design</p>
+                        <div class="work-tags">
+                            <span class="tag">Android</span>
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Material Design</span>
+                        </div>
+                        <button class="view-project-btn" data-project="project6">View Project</button>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=200&h=200&fit=crop" alt="Social Media App">
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education">
+        <div class="section-header">
+            <h3 class="section-subtitle">EXPERIENCE & EDUCATION</h3>
+            <h2 class="section-title">My Journey</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2024</div>
+                    <h3 class="timeline-title">Senior Product Designer</h3>
+                    <p class="timeline-company">TechCorp Inc.</p>
+                    <p class="timeline-description">Leading design initiatives for enterprise products, mentoring junior designers, and establishing design systems.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Leadership</span>
+                        <span class="tag">Design Systems</span>
+                        <span class="tag">Mentoring</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2022</div>
+                    <h3 class="timeline-title">Product Designer</h3>
+                    <p class="timeline-company">StartupXYZ</p>
+                    <p class="timeline-description">Designed user experiences for mobile and web applications, collaborated with development teams.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Mobile Design</span>
+                        <span class="tag">UX Research</span>
+                        <span class="tag">Prototyping</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2020</div>
+                    <h3 class="timeline-title">UI/UX Designer</h3>
+                    <p class="timeline-company">Design Studio</p>
+                    <p class="timeline-description">Created visual designs and user interfaces for various client projects.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Visual Design</span>
+                        <span class="tag">Client Work</span>
+                        <span class="tag">Branding</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2018</div>
+                    <h3 class="timeline-title">Design Degree</h3>
+                    <p class="timeline-company">University of Design</p>
+                    <p class="timeline-description">Bachelor's degree in Graphic Design with focus on digital media and user experience.</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Education</span>
+                        <span class="tag">Graphic Design</span>
+                        <span class="tag">Digital Media</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2 class="section-title">Happy Clients Say</h2>
+            <p class="section-description">
+                Hear what our satisfied clients have to say about their experience working with us.
+            </p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="testimonial-content">
+                    <h4 class="client-name">John Smith</h4>
+                    <p class="client-title">CEO, Liruria</p>
+                    <div class="rating">5.0</div>
+                    <p class="testimonial-text">
+                        "Exceptional work and attention to detail. The final product exceeded our expectations."
+                    </p>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="testimonial-content">
+                    <h4 class="client-name">Sarah Johnson</h4>
+                    <p class="client-title">Design Director, TechCorp</p>
+                    <div class="rating">3.0</div>
+                    <p class="testimonial-text">
+                        "Great collaboration and innovative solutions for our design challenges."
+                    </p>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="testimonial-content">
+                    <h4 class="client-name">Mike Davis</h4>
+                    <p class="client-title">Founder, StartupXYZ</p>
+                    <div class="rating">4.0</div>
+                    <p class="testimonial-text">
+                        "Professional approach and delivered exactly what we needed on time."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="section-header">
+            <h3 class="section-subtitle">STORIES</h3>
+            <h2 class="section-title">Blog Update</h2>
+            <p class="section-description">
+                Insights, thoughts, and updates from our design journey and industry observations.
+            </p>
+        </div>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" alt="A Great Journey">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">A great journey</h3>
+                    <p class="blog-date">7 October 2019</p>
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300&h=200&fit=crop" alt="We Travelled Much">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">We travelled much (first)</h3>
+                    <p class="blog-date">7 October 2019</p>
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=300&h=200&fit=crop" alt="We Travelled Much Second">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">We travelled much (second)</h3>
+                    <p class="blog-date">7 October 2019</p>
+                </div>
+                <div class="card-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2 class="contact-title">Lets Connect there</h2>
+            <button class="btn btn-primary">Contact Us</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">JD</div>
+                <p class="footer-description">
+                    Creating innovative digital experiences that connect users with meaningful solutions. 
+                    Specializing in user-centered design and cutting-edge technology.
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#portfolio">Resume</a></li>
+                    <li><a href="#portfolio">Project</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Contact Info</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> jon@dawson.design</p>
+                    <p><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 class="footer-title">Newsletter</h4>
+                <div class="newsletter">
+                    <input type="email" placeholder="Email Address" class="newsletter-input">
+                    <button class="newsletter-btn">Send</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">Copyright 2024 | Designed by Developer</p>
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle">Project Title</h2>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Project Image">
+                </div>
+                <div class="modal-info">
+                    <div class="project-description" id="modalDescription">
+                        <p>Project description will go here...</p>
+                    </div>
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <h4>Technologies Used</h4>
+                            <div class="tech-tags" id="modalTechTags"></div>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Project Duration</h4>
+                            <p id="modalDuration">2-3 months</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>Client</h4>
+                            <p id="modalClient">Client Name</p>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link" id="modalLiveLink" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                        <a href="#" class="project-link" id="modalGithubLink" target="_blank">
+                            <i class="fab fa-github"></i> Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+        <div class="spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+        </div>
+    </div>
+
+    <!-- Cursor Follower -->
+    <div class="cursor-follower" id="cursorFollower"></div>
+    
+    <!-- Particle Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
